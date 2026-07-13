@@ -1,0 +1,10 @@
+# Compiled binary
+telemetry
+
+# Compiler artifacts
+*.o
+*.out
+
+# OS-specific
+.DS_Store
+Thumbs.db

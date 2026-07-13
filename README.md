@@ -22,10 +22,10 @@ The project was developed as part of a university course on Real-Time and Embedd
 The application follows a classic **producer–consumer** design, extended with a third thread dedicated to periodic system monitoring. Three POSIX threads run concurrently for the entire lifetime of the program:
 
 ```
-┌──────────────────┐      JSON strings      ┌──────────────────┐
+┌───────────────────┐      JSON strings      ┌──────────────────┐
 │  producer_thread  │ ─────────────────────► │  Circular Queue  │
 │  (WebSocket I/O)  │                        │   (100 slots)    │
-└──────────────────┘                        └────────┬─────────┘
+└───────────────────┘                        └────────┬─────────┘
                                                       │
                                                       ▼
                                              ┌──────────────────┐
